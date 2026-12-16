@@ -1,8 +1,12 @@
+
+# Print Queue Management
+
 ## Thông tin sinh viên
 
-- Họ và tên: Nguyễn Hà Anh
+- Họ và tên: [Nguyễn Hà Anh]
 - Mã sinh viên: 25S1020007
-- Lớp: 25102B
+- Lớp: [25102B]
+
 ## Giới thiệu
 
 Chương trình quản lý hàng đợi in của phòng máy,
